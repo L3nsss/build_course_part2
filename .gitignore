@@ -1,0 +1,14 @@
+# build folders
+build/
+build-ninja/
+
+# cmake leftovers
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.user
+
+# binaries / objects
+*.o
+*.a
+app
