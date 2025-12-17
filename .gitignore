@@ -12,3 +12,5 @@ Makefile.user
 *.o
 *.a
 app
+ninja/
+ninja_files.tar.gz
